@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel — DMS Digital Marketing Services &amp; Academy</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="icon" type="image/jpeg" href="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Back to DMS Public Website">
+        <img
+          src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+          data-dms-banner
+          alt="DMS Logo"
+          class="brand-mark"
+          width="38"
+          height="38"
+        />
+        <span class="brand-text">
+          <span class="brand-name">D<span class="text-gradient">M</span>S Admin</span>
+          <span class="brand-sub">Study Materials Manager</span>
+        </span>
+      </a>
+
+      <div style="display: flex; align-items: center; gap: 0.5rem;">
+        <a href="index.html" class="btn btn-secondary btn-sm">View Site</a>
+        <button type="button" id="logout-btn" class="btn btn-secondary btn-sm" hidden>
+          Log Out
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      <!-- Global Status Alert -->
+      <div id="admin-alert" class="notice-banner" role="status" aria-live="polite" hidden></div>
+
+      <!-- Checking Session View -->
+      <section id="checking-view" class="state-box" hidden>
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Verifying admin session...</p>
+      </section>
+
+      <!-- Login View -->
+      <section id="login-view" class="auth-card">
+        <h1 class="auth-title">Admin <span class="text-gradient">Login</span></h1>
+        <p class="auth-subtitle">
+          Enter your admin password. Verification happens securely on the Google Apps Script server.
+        </p>
+
+        <form id="login-form">
+          <div class="form-group">
+            <label for="admin-password" class="form-label">Admin Password</label>
+            <input
+              type="password"
+              id="admin-password"
+              class="input"
+              placeholder="Enter password"
+              autocomplete="current-password"
+              required
+            />
+          </div>
+
+          <button type="submit" id="login-submit-btn" class="btn btn-primary" style="width: 100%;">
+            Log In
+          </button>
+        </form>
+      </section>
+
+      <!-- Dashboard View -->
+      <section id="dashboard-view" hidden>
+        <div class="admin-toolbar">
+          <div>
+            <span class="section-kicker">DMS Academy</span>
+            <h1 class="section-title" style="margin-top: 0.2rem;">Manage Study Materials</h1>
+          </div>
+          <button type="button" id="refresh-btn" class="btn btn-secondary btn-sm">
+            Refresh List
+          </button>
+        </div>
+
+        <div class="admin-layout">
+          <!-- Add / Edit Form -->
+          <div class="panel-card">
+            <h2 id="form-heading" class="panel-card-title">Add New Material</h2>
+
+            <form id="material-form" novalidate>
+              <input type="hidden" id="material-id" value="" />
+
+              <div class="form-group">
+                <label for="field-title" class="form-label">Title *</label>
+                <input
+                  type="text"
+                  id="field-title"
+                  class="input"
+                  maxlength="160"
+                  placeholder="e.g., Meta Ads Funnel Blueprint"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="field-description" class="form-label">Description *</label>
+                <textarea
+                  id="field-description"
+                  class="textarea"
+                  maxlength="1000"
+                  placeholder="Short summary of what students will learn..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="field-class" class="form-label">Class *</label>
+                  <input
+                    type="text"
+                    id="field-class"
+                    class="input"
+                    list="class-suggestions"
+                    maxlength="80"
+                    placeholder="e.g., Batch A"
+                    required
+                  />
+                  <datalist id="class-suggestions"></datalist>
+                </div>
+
+                <div class="form-group">
+                  <label for="field-subject" class="form-label">Subject *</label>
+                  <input
+                    type="text"
+                    id="field-subject"
+                    class="input"
+                    list="subject-suggestions"
+                    maxlength="80"
+                    placeholder="e.g., Advertising"
+                    required
+                  />
+                  <datalist id="subject-suggestions"></datalist>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="field-type" class="form-label">Type *</label>
+                <input
+                  type="text"
+                  id="field-type"
+                  class="input"
+                  list="type-suggestions"
+                  maxlength="60"
+                  placeholder="e.g., PDF Notes, Google Doc, Slides"
+                  required
+                />
+                <datalist id="type-suggestions">
+                  <option value="PDF Notes"></option>
+                  <option value="Google Doc"></option>
+                  <option value="Slides"></option>
+                  <option value="Worksheet"></option>
+                  <option value="Checklist"></option>
+                </datalist>
+              </div>
+
+              <div class="form-group">
+                <label for="field-drive-link" class="form-label">Google Drive / Google Docs Link *</label>
+                <input
+                  type="url"
+                  id="field-drive-link"
+                  class="input"
+                  placeholder="https://drive.google.com/..."
+                  required
+                />
+                <span class="form-hint">
+                  Only <code>https://drive.google.com/...</code> or <code>https://docs.google.com/...</code> links are accepted.
+                </span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="save-material-btn" class="btn btn-primary" style="flex: 1;">
+                  Add Material
+                </button>
+                <button type="button" id="cancel-edit-btn" class="btn btn-secondary" hidden>
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Existing Materials List -->
+          <div class="panel-card">
+            <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem;">
+              <h2 class="panel-card-title" style="margin: 0;">
+                Saved Materials (<span id="admin-count">0</span>)
+              </h2>
+              <div style="flex: 1; min-width: 200px; max-width: 280px;">
+                <label for="admin-search" class="sr-only">Filter saved materials</label>
+                <input
+                  type="search"
+                  id="admin-search"
+                  class="input"
+                  placeholder="Search materials..."
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div id="admin-materials-list" class="admin-list"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Delete Confirmation Modal -->
+  <div
+    id="delete-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="delete-modal-title"
+  >
+    <div class="modal-card">
+      <h2 id="delete-modal-title" class="modal-title">Delete Material?</h2>
+      <p id="delete-modal-body" class="modal-body">
+        Are you sure you want to delete this study material? This removes it from your Google Sheet and cannot be undone.
+      </p>
+      <div class="modal-actions">
+        <button type="button" id="cancel-delete-btn" class="btn btn-secondary btn-sm">
+          Cancel
+        </button>
+        <button type="button" id="confirm-delete-btn" class="btn btn-danger btn-sm">
+          Yes, Delete
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer (Icons Only — No Visible Addresses) -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-icons" aria-label="Contact and social links">
+        <a
+          href="mailto:dms.digitalservices1@gmail.com"
+          class="footer-icon-link"
+          aria-label="Send email"
+          title="Email"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.instagram.com/dms.digitalservices"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-icon-link"
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.youtube.com/@DMS-DigitalMarketingServic-e2s"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-icon-link"
+          aria-label="YouTube"
+          title="YouTube"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="footer-year"></span> DMS Digital Marketing Services &amp; Academy</p>
+    </div>
+  </footer>
+
+  <script src="js/banner-data.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
