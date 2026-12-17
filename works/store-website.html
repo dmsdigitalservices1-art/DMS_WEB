@@ -1,37 +1,4 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shop Landing Website | DMS Digital Marketing Services</title>
-<meta name="description" content="A clean landing website for your shop — showcase products, take orders on WhatsApp and look professional to every customer who searches for you.">
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
-body{background:#0b1020;color:#eef1ff}
-.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
-.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,16,32,.25),#0b1020 92%)}
-.hero .inner{position:relative;padding:48px 6vw;max-width:900px}
-.tag{display:inline-block;background:#6d5cff;color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
-h1{font-size:clamp(38px,7vw,72px);margin:16px 0 12px;line-height:1.05}
-.sub{font-size:clamp(16px,2.4vw,20px);color:#c9d2ff;max-width:680px;line-height:1.6}
-.btns{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
-.btn{padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700}
-.btn.primary{background:linear-gradient(90deg,#6d5cff,#00c2ff);color:#fff}
-.btn.ghost{border:1px solid #4a5578;color:#eef1ff}
-.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:20px 6vw 60px;max-width:1200px;margin:auto}
-.card{background:#141b36;border:1px solid #26305a;border-radius:18px;padding:26px}
-.card h3{margin-bottom:10px;font-size:20px}
-.card p{color:#aeb9e8;line-height:1.6}
-.cta{text-align:center;padding:20px 6vw 70px}
-.cta h2{font-size:clamp(26px,4vw,40px);margin-bottom:18px}
-footer{text-align:center;padding:24px;color:#7c88b8;border-top:1px solid #1d2647}
-footer a{color:#9db4ff}
-</style></head><body>
-<section class="hero"><img src="../assets/works/store-website.webp" alt="Shop Landing Website"><div class="shade"></div>
-<div class="inner"><span class="tag">Store Website · Sample Work by DMS</span><h1>Fresh Groceries, Delivered Fast</h1><p class="sub">A clean landing website for your shop — showcase products, take orders on WhatsApp and look professional to every customer who searches for you.</p>
-<div class="btns"><a class="btn primary" href="https://www.instagram.com/dms.digitalservices" target="_blank" rel="noopener">DM "DMS" on Instagram</a>
-<a class="btn ghost" href="../index.html#portfolio">← Back to Our Works</a></div></div></section>
-<section class="feats"><div class="card"><h3>Product Showcase</h3><p>Your best products with prices, photos and offers.</p></div><div class="card"><h3>WhatsApp Orders</h3><p>One-tap ordering straight to your WhatsApp number.</p></div><div class="card"><h3>Google Presence</h3><p>A link you can share everywhere — Instagram bio, visiting card, Google.</p></div></section>
-<section class="cta"><h2>Want a website for your shop?</h2>
-<div class="btns" style="justify-content:center"><a class="btn primary" href="https://www.instagram.com/dms.digitalservices" target="_blank" rel="noopener">Message @dms.digitalservices</a>
-<a class="btn ghost" href="mailto:dms.digitalservices1@gmail.com">Email Us</a></div></section>
-<footer>© DMS – Digital Marketing Services & Academy · <a href="../index.html">Home</a></footer>
-</body></html>
+<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>FreshKart Grocery Store</title><style>*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}html{scroll-behavior:smooth}body{background:#f4fbf2;color:#14301a}nav{position:sticky;top:0;display:flex;justify-content:space-between;padding:16px 6vw;background:#14532d;color:#fff;z-index:9}nav a{color:#fff;text-decoration:none;margin-left:18px}.hero{min-height:82vh;background:linear-gradient(rgba(10,40,20,.35),rgba(10,40,20,.9)),url(../assets/works/store-website.webp) center/cover;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:80px 6vw}.hero h1{font-size:clamp(40px,7vw,76px)}.hero p{font-size:19px;margin:16px 0 24px}.btn{display:inline-block;background:#22c55e;color:#fff;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:800;width:fit-content}section{padding:60px 6vw}h2{font-size:34px;margin-bottom:24px;color:#14532d}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.card{background:#fff;border:1px solid #d7ecd2;border-radius:16px;padding:22px}.emoji{font-size:40px}.price{font-weight:800;color:#15803d;margin-top:8px}.add{margin-top:12px;background:#14532d;color:#fff;border:0;padding:10px 18px;border-radius:999px;font-weight:700;cursor:pointer}footer{text-align:center;padding:28px;background:#14532d;color:#d9f2dd}footer a{color:#a7f3c5}</style></head><body><nav><b>🛒 FreshKart Stores</b><div><a href='#shop'>Shop</a><a href='#delivery'>Delivery</a></div></nav>
+<header class='hero'><h1>Fresh Groceries,<br>Delivered Fast</h1><p>Order by WhatsApp, get it at your door in 30 minutes.</p><a class='btn' href='#shop'>Start Shopping ↓</a></header>
+<section id='shop'><h2>Today's Fresh Picks</h2><div class='grid'><div class='card'><div class='emoji'>🍅</div><h3>Fresh Tomatoes 1kg</h3><div class='price'>₹40</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🥛</div><h3>Milk 1L</h3><div class='price'>₹66</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🍞</div><h3>Brown Bread</h3><div class='price'>₹45</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🥚</div><h3>Eggs (12)</h3><div class='price'>₹84</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🍚</div><h3>Basmati Rice 5kg</h3><div class='price'>₹449</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🍌</div><h3>Banana Dozen</h3><div class='price'>₹60</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🧀</div><h3>Paneer 200g</h3><div class='price'>₹95</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div><div class='card'><div class='emoji'>🍎</div><h3>Apples 1kg</h3><div class='price'>₹180</div><button class='add' onclick="alert('Added! Order on WhatsApp to confirm.')">Add +</button></div></div></section>
+<section id='delivery'><h2>How It Works</h2><div class='grid'><div class='card'><h3>1. Pick Items</h3><p>Choose from fresh daily stock.</p></div><div class='card'><h3>2. WhatsApp Order</h3><p>Send your list, we confirm total.</p></div><div class='card'><h3>3. Door Delivery</h3><p>30-min delivery · UPI / Cash</p></div></div></section><footer>Sample website by <a href='../index.html#portfolio'>DMS Digital Marketing Services</a> · <a href='https://www.instagram.com/dms.digitalservices'>DM @dms.digitalservices</a> to get a website like this</footer></body></html>
