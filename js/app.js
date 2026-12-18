@@ -3,6 +3,24 @@
 
   const { isConfigured, isValidGoogleDriveOrDocsUrl, escapeHtml, formatDate, apiGet } = window.DMSUtils;
 
+  const FEATURED_MATERIALS = [
+    {
+      id: '12th-chemistry-tamil-important-questions',
+      title: '12th Chemistry Important Questions — Tamil Medium',
+      description: 'Important questions for Class 12 Chemistry in Tamil medium. Free PDF — download and start your revision.',
+      class: '12th',
+      subject: 'Chemistry',
+      type: 'Important Questions PDF',
+      driveLink: 'https://drive.google.com/file/d/1vna3kdZvw7Oocj14i6NB4M5eatKieE8_/view?usp=drivesdk',
+      date: '2026-12-18T00:00:00.000Z',
+    },
+  ];
+
+  function withFeaturedMaterials(materials) {
+    const links = new Set(materials.map(function (item) { return item.driveLink; }));
+    return FEATURED_MATERIALS.filter(function (item) { return !links.has(item.driveLink); }).concat(materials);
+  }
+
   const SAMPLE_MATERIALS = [
     {
       id: 'preview-1',
@@ -281,7 +299,7 @@
         'Demo preview mode: showing sample materials. Connect your Google Apps Script Web App URL in js/config.js to display your live Google Sheet materials.',
         false
       );
-      state.allMaterials = SAMPLE_MATERIALS.slice();
+      state.allMaterials = withFeaturedMaterials(SAMPLE_MATERIALS.slice());
       populateFilterOptions(state.allMaterials);
       renderMaterials();
       return;
@@ -290,16 +308,17 @@
     try {
       const data = await apiGet({ action: 'list' });
       const list = Array.isArray(data.materials) ? data.materials : [];
-      state.allMaterials = list.filter(function (item) {
+      state.allMaterials = withFeaturedMaterials(list.filter(function (item) {
         return item && isValidGoogleDriveOrDocsUrl(item.driveLink);
-      });
+      }));
       hideNotice();
       populateFilterOptions(state.allMaterials);
       renderMaterials();
     } catch (err) {
       showNotice(err.message || 'Unable to load study materials right now. Please try again shortly.', true);
-      state.allMaterials = [];
-      renderErrorState();
+      state.allMaterials = FEATURED_MATERIALS.slice();
+      populateFilterOptions(state.allMaterials);
+      renderMaterials();
     }
   }
 
