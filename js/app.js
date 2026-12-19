@@ -21,6 +21,31 @@
     return FEATURED_MATERIALS.filter(function (item) { return !links.has(item.driveLink); }).concat(materials);
   }
 
+  // Leo flow: Website View -> Blogger material page -> Download (Drive direct).
+  // Fill bloggerUrl per Drive file ID after each Blogger page is published.
+  // Empty = safe fallback to Blogger search for that exact title (never broken).
+  const BLOGGER_MATERIAL_LINKS = {
+    '1gmP7YJDX8bLqn8wqifJgAC0miP3D7Val': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-half-yearly-2026-free-pdf-dms.html',
+    '11FRsthOEpuk0IdT_1WFSL_Xy7OAV4esj': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-tamil-medium.html',
+    '1zyZCU7gs6mIz2-PcJphBnMG41E9qotUh': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-english-medium.html',
+    '1-EamQKqSNgkg8CYO8mpRGOSNTA3RVW11': 'https://dmsdigitalacademy.blogspot.com/2026/12/computer-science-study-material-english.html',
+    '1yya974r7FufScGlkQjPPpwlyfR26z5pM': 'https://dmsdigitalacademy.blogspot.com/2026/12/computer-science-study-material-tamil.html',
+    '1lDLwP1O531jQSQfQ36y2MGAfMZwJCPmc': 'https://dmsdigitalacademy.blogspot.com/2026/12/english-study-material-3-free-pdf-dms.html',
+    '1Jw-XtdYWcT-VkDi5NnB75XAdr1Jd9b5i': 'https://dmsdigitalacademy.blogspot.com/2026/12/english-grammar-study-material-free-pdf.html',
+    '1t91_iVhLOEymf8_IE-ts8MFphXUM-SjM': 'https://dmsdigitalacademy.blogspot.com/2026/12/tamil-study-material-free-pdf-dms.html',
+    '1vna3kdZvw7Oocj14i6NB4M5eatKieE8_': 'https://dmsdigitalacademy.blogspot.com/2026/12/chemistry-study-material-tamil-medium.html',
+    '1mFoG20HP2_9obFTl1C4PXxnHj5akzRh6': 'https://dmsdigitalacademy.blogspot.com/2026/12/biology-study-material-tamil-medium.html',
+    '1mCLIa-FQ5-UGv8ajylobZIIH9H3QGAWV': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-tamil-medium_19.html',
+    '1CpDUp7sDHsF71evIBEgp4iRbDy13FIkG': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-english-medium_19.html',
+    '1srOFm2nzE_lEoz5SKVowSpW3OiUkR-OS': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-study-material-free-pdf-dms.html',
+  };
+  function bloggerViewUrl(item) {
+    const m = String(item.driveLink || '').match(/\/file\/d\/([^/]+)/);
+    const mapped = m && BLOGGER_MATERIAL_LINKS[m[1]];
+    if (mapped) return mapped;
+    return 'https://dmsdigitalacademy.blogspot.com/search?q=' + encodeURIComponent(item.title || '12th Study Materials');
+  }
+
   const SAMPLE_MATERIALS = [
     {
       id: 'preview-1',
@@ -405,9 +430,7 @@
 
     els.materialsGrid.innerHTML = filtered
       .map(function (item) {
-        const safeHref = isValidGoogleDriveOrDocsUrl(item.driveLink)
-          ? escapeHtml(item.driveLink.trim())
-          : '#';
+        const safeHref = escapeHtml(bloggerViewUrl(item));
         return (
           '<article class="material-card">' +
             '<div>' +
@@ -423,11 +446,10 @@
               '<span class="material-date">' + escapeHtml(formatDate(item.date)) + '</span>' +
               '<a class="btn btn-primary btn-sm" href="' + safeHref + '" target="_blank" rel="noopener noreferrer">' +
                 '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-                  '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>' +
-                  '<polyline points="7 10 12 15 17 10"></polyline>' +
-                  '<line x1="12" y1="15" x2="12" y2="3"></line>' +
+                  '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>' +
+                  '<circle cx="12" cy="12" r="3"></circle>' +
                 '</svg>' +
-                'Download' +
+                'View' +
               '</a>' +
             '</div>' +
           '</article>'
