@@ -25,7 +25,9 @@
     .poster-body { padding:1rem 1.1rem 1.15rem; }
     .poster-body h2 { font-size:1.15rem; margin:.35rem 0 .3rem; }
     .poster-body p { margin:0; opacity:.85; }
-    .promo-video-wrap { max-width:430px; margin:0 auto 2.5rem; text-align:center; }
+    .promo-video-wrap { max-width:900px; margin:0 auto 2.5rem; text-align:center; }
+    .promo-video-grid { display:grid; grid-template-columns:1fr; gap:1.25rem; margin-top:1rem; text-align:left; }
+    @media (min-width:720px){ .promo-video-grid{ grid-template-columns:1fr 1fr; } }
     .promo-video-card { background:var(--surface); border:1px solid var(--border-orange); border-radius:var(--radius-lg); overflow:hidden; }
     .promo-video-card video { display:block; width:100%; height:auto; background:#000; }
     .poster-note { margin-top:1rem; padding:1rem 1.15rem; border:1px dashed var(--border-orange); border-radius:var(--radius-lg); }
@@ -76,15 +78,28 @@
         </p>
         <div class="promo-video-wrap">
           <span class="section-kicker">Sample Promotion Videos</span>
-          <div class="promo-video-card" style="margin-top:1rem;">
-            <video controls playsinline preload="metadata" poster="assets/videos/saree-shop-promotion-poster.webp" aria-label="Saree Shop Promotion Video">
-              <source src="assets/videos/saree-shop-promotion.mp4" type="video/mp4" />
-              Your browser does not support video playback.
-            </video>
-            <div class="poster-body" style="text-align:left;">
-              <span class="portfolio-tag">Promotion Video</span>
-              <h2>Saree Shop Promotion Video</h2>
-              <p>Short shop promotion video sample, made for Instagram Reels, Facebook and WhatsApp.</p>
+          <div class="promo-video-grid">
+            <div class="promo-video-card">
+              <video controls playsinline preload="metadata" poster="assets/videos/saree-shop-promotion-poster.webp" aria-label="Saree Shop Promotion Video">
+                <source src="assets/videos/saree-shop-promotion.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <div class="poster-body">
+                <span class="portfolio-tag">Promotion Video</span>
+                <h2>Saree Shop Promotion Video</h2>
+                <p>Short shop promotion video sample, made for Instagram Reels, Facebook and WhatsApp.</p>
+              </div>
+            </div>
+            <div class="promo-video-card">
+              <video controls playsinline preload="metadata" poster="assets/videos/styles-textiles-promotion-poster.webp" aria-label="Styles Textiles Promotion Video">
+                <source src="assets/videos/styles-textiles-promotion.mp4" type="video/mp4" />
+                Your browser does not support video playback.
+              </video>
+              <div class="poster-body">
+                <span class="portfolio-tag">Promotion Video</span>
+                <h2>Styles Textiles Promotion Video</h2>
+                <p>Textile shop walkthrough promotion video sample, made for Instagram Reels, Facebook and WhatsApp.</p>
+              </div>
             </div>
           </div>
         </div>
