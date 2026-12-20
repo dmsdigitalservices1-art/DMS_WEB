@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dms-digital-academy.vercel.app/sitemap.xml
