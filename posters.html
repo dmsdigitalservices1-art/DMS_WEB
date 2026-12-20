@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sample Poster Designs | DMS Digital Marketing Services &amp; Academy</title>
+  <meta name="description" content="Premium sample poster designs by DMS for jewellery, textiles, restaurants, beauty and product brands. DM DMS to get a poster for your shop." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .poster-hero { padding: 3.5rem 0 1rem; }
+    .poster-filters { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.25rem 0 1.75rem; }
+    .poster-filter-btn { cursor:pointer; }
+    .poster-filter-btn[aria-pressed="true"] { outline:2px solid #ffb000; outline-offset:2px; }
+    .poster-grid { columns:1; column-gap:1.25rem; }
+    @media (min-width:720px){ .poster-grid{ columns:2; } }
+    @media (min-width:1024px){ .poster-grid{ columns:3; } }
+    .poster-card { break-inside:avoid; margin:0 0 1.25rem; background:var(--surface); border:1px solid var(--border-orange); border-radius:var(--radius-lg); overflow:hidden; }
+    .poster-card[hidden]{ display:none; }
+    .poster-card button { display:block; width:100%; padding:0; border:0; background:none; cursor:zoom-in; }
+    .poster-card img { display:block; width:100%; height:auto; }
+    .poster-body { padding:1rem 1.1rem 1.15rem; }
+    .poster-body h2 { font-size:1.15rem; margin:.35rem 0 .3rem; }
+    .poster-body p { margin:0; opacity:.85; }
+    .poster-note { margin-top:1rem; padding:1rem 1.15rem; border:1px dashed var(--border-orange); border-radius:var(--radius-lg); }
+    .poster-cta { margin-top:2.5rem; padding:1.75rem 1.25rem; text-align:center; background:var(--surface); border:1px solid var(--border-orange); border-radius:var(--radius-lg); }
+    .poster-cta .btn { margin:.35rem; }
+    dialog.poster-lightbox { border:0; padding:0; background:transparent; max-width:min(94vw,760px); }
+    dialog.poster-lightbox::backdrop { background:rgba(0,0,0,.88); }
+    dialog.poster-lightbox img { display:block; width:100%; height:auto; max-height:92vh; object-fit:contain; border-radius:14px; }
+    .poster-close { position:absolute; top:.6rem; right:.6rem; width:42px; height:42px; border-radius:50%; border:0; font-size:1.3rem; cursor:pointer; background:#ffb000; color:#111; }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html#home" class="brand-link" aria-label="DMS Home">
+        <img src="assets/dms-banner.jpg" alt="DMS Logo" class="brand-mark" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">D<span class="text-gradient">M</span>S</span>
+          <span class="brand-sub">Digital Marketing Services &amp; Academy</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#materials" class="nav-link">Materials</a>
+        <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+        <a href="posters.html" class="nav-link" aria-current="page">Posters</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="jobs.html" class="nav-link">Jobs</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="poster-hero">
+      <div class="container">
+        <span class="section-kicker">Sample Poster Designs</span>
+        <h1 class="section-title" style="margin-top:.45rem;">Posters That Make Your <span class="text-gradient">Shop Look Premium.</span></h1>
+        <p class="section-subtitle" style="margin-top:.85rem;">
+          Jewellery, textiles, restaurant, beauty and product poster samples by DMS.
+          Tap any poster to view it full size. Your shop name, offer, phone number and logo can be designed in this style.
+        </p>
+        <div class="poster-filters" role="group" aria-label="Filter posters">
+          <button type="button" class="btn btn-primary poster-filter-btn" data-filter="all" aria-pressed="true">All Posters</button>
+          <button type="button" class="btn btn-secondary poster-filter-btn" data-filter="jewellery" aria-pressed="false">Jewellery</button>
+          <button type="button" class="btn btn-secondary poster-filter-btn" data-filter="textiles" aria-pressed="false">Textiles</button>
+          <button type="button" class="btn btn-secondary poster-filter-btn" data-filter="restaurant" aria-pressed="false">Restaurant</button>
+          <button type="button" class="btn btn-secondary poster-filter-btn" data-filter="beauty" aria-pressed="false">Beauty &amp; Products</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="poster-grid" id="poster-grid">
+          <article class="poster-card" data-kind="jewellery">
+            <button type="button" data-full="assets/posters/sss-gold-jewellers.webp" aria-label="View SSS Gold Jewellers poster full size"><img src="assets/posters/sss-gold-jewellers.webp" alt="SSS Gold Jewellers premium gold necklace poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Jewellery</span><h2>SSS Gold Jewellers</h2><p>Premium bridal gold collection poster with offer highlight.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="textiles">
+            <button type="button" data-full="assets/posters/gopi-textiles.webp" aria-label="View Gopi Textiles poster full size"><img src="assets/posters/gopi-textiles.webp" alt="Gopi Textiles premium ethnic gift set poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Textiles</span><h2>Gopi Textiles</h2><p>Timeless Elegance ethnic gift set poster for a textile shop.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="restaurant">
+            <button type="button" data-full="assets/posters/small-restaurant.webp" aria-label="View Small Restaurant poster full size"><img src="assets/posters/small-restaurant.webp" alt="Small Restaurant biryani and home delivery poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Restaurant</span><h2>Small Restaurant</h2><p>Food poster with specialities, prices and free home delivery.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="beauty">
+            <button type="button" data-full="assets/posters/naturals-aloe-vera.webp" aria-label="View Naturals Aloe Vera poster full size"><img src="assets/posters/naturals-aloe-vera.webp" alt="Naturals Aloe Vera product promotion poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Product Promotion</span><h2>Naturals Aloe Vera</h2><p>Clean natural product poster with a limited-time offer.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="beauty">
+            <button type="button" data-full="assets/posters/abc-hair-solution.webp" aria-label="View ABC Hair Solution poster full size"><img src="assets/posters/abc-hair-solution.webp" alt="ABC Hair Solution keratin hair mask poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Beauty</span><h2>ABC Hair Solution</h2><p>Premium hair-care product poster with benefits and offer.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="jewellery">
+            <button type="button" data-full="assets/posters/golden-heritage-jewellers.webp" aria-label="View Golden Heritage Jewellers poster full size"><img src="assets/posters/golden-heritage-jewellers.webp" alt="Golden Heritage Jewellers pure gold poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Jewellery</span><h2>Golden Heritage Jewellers</h2><p>Pure gold collection poster with trust and offer details.</p></div>
+          </article>
+
+          <article class="poster-card" data-kind="beauty">
+            <button type="button" data-full="assets/posters/naturals-tea-tree.webp" aria-label="View Naturals Tea Tree poster full size"><img src="assets/posters/naturals-tea-tree.webp" alt="Naturals Tea Tree face wash product poster sample" loading="lazy" /></button>
+            <div class="poster-body"><span class="portfolio-tag">Product Promotion</span><h2>Naturals Tea Tree</h2><p>Bold face-wash product poster made to stop the scroll.</p></div>
+          </article>
+        </div>
+
+        <p class="poster-note"><strong>Note:</strong> These are sample designs created to show DMS poster styles. Shop names, offers, addresses and phone numbers shown are sample details.</p>
+
+        <div class="poster-cta">
+          <span class="section-kicker">Your Shop Next</span>
+          <h2 class="section-title" style="margin-top:.45rem;">Want a Poster Like This for <span class="text-gradient">Your Shop?</span></h2>
+          <p class="section-subtitle" style="margin:.85rem auto 1.25rem;">Send your shop name, product photo and offer. DMS will design a premium poster ready for Instagram, Facebook and WhatsApp.</p>
+          <a class="btn btn-primary" href="https://www.instagram.com/dms.digitalservices/" target="_blank" rel="noopener">DM &ldquo;DMS&rdquo; on Instagram</a>
+          <a class="btn btn-secondary" href="https://www.facebook.com/dmsdigitalservicesindia" target="_blank" rel="noopener">Message on Facebook</a>
+          <a class="btn btn-secondary" href="index.html#contact">Contact DMS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> DMS Digital Marketing Services &amp; Academy</p>
+    </div>
+  </footer>
+
+  <dialog class="poster-lightbox" id="poster-lightbox" aria-label="Poster full view">
+    <button type="button" class="poster-close" id="poster-close" aria-label="Close full view">&times;</button>
+    <img id="poster-lightbox-img" src="" alt="Poster full view" />
+  </dialog>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-toggle');
+      var nav = document.getElementById('site-nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () {
+          var open = nav.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      }
+      var year = document.getElementById('footer-year');
+      if (year) year.textContent = new Date().getFullYear();
+
+      var buttons = document.querySelectorAll('.poster-filter-btn');
+      var cards = document.querySelectorAll('.poster-card');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+          cards.forEach(function (card) {
+            card.hidden = !(filter === 'all' || card.getAttribute('data-kind') === filter);
+          });
+        });
+      });
+
+      var dialog = document.getElementById('poster-lightbox');
+      var dialogImg = document.getElementById('poster-lightbox-img');
+      document.querySelectorAll('[data-full]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          dialogImg.src = btn.getAttribute('data-full');
+          dialogImg.alt = btn.getAttribute('aria-label') || 'Poster full view';
+          if (dialog.showModal) dialog.showModal();
+        });
+      });
+      document.getElementById('poster-close').addEventListener('click', function () { dialog.close(); });
+      dialog.addEventListener('click', function (event) {
+        if (event.target === dialog) dialog.close();
+      });
+    })();
+  </script>
+</body>
+</html>
