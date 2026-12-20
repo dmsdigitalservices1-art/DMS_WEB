@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sample Poster Designs | DMS Digital Marketing Services &amp; Academy</title>
-  <meta name="description" content="Premium sample poster designs by DMS for jewellery, textiles, restaurants, beauty and product brands. DM DMS to get a poster for your shop." />
+  <title>Poster &amp; Video Designs | DMS Digital Marketing Services &amp; Academy</title>
+  <meta name="description" content="Premium sample poster and promotion video designs by DMS for jewellery, textiles, restaurants, beauty and product brands. DM DMS to get a poster or promotion video for your shop." />
   <meta name="theme-color" content="#000000" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,6 +25,9 @@
     .poster-body { padding:1rem 1.1rem 1.15rem; }
     .poster-body h2 { font-size:1.15rem; margin:.35rem 0 .3rem; }
     .poster-body p { margin:0; opacity:.85; }
+    .promo-video-wrap { max-width:430px; margin:0 auto 2.5rem; text-align:center; }
+    .promo-video-card { background:var(--surface); border:1px solid var(--border-orange); border-radius:var(--radius-lg); overflow:hidden; }
+    .promo-video-card video { display:block; width:100%; height:auto; background:#000; }
     .poster-note { margin-top:1rem; padding:1rem 1.15rem; border:1px dashed var(--border-orange); border-radius:var(--radius-lg); }
     .poster-cta { margin-top:2.5rem; padding:1.75rem 1.25rem; text-align:center; background:var(--surface); border:1px solid var(--border-orange); border-radius:var(--radius-lg); }
     .poster-cta .btn { margin:.35rem; }
@@ -65,12 +68,28 @@
   <main>
     <section class="poster-hero">
       <div class="container">
-        <span class="section-kicker">Sample Poster Designs</span>
-        <h1 class="section-title" style="margin-top:.45rem;">Posters That Make Your <span class="text-gradient">Shop Look Premium.</span></h1>
+        <span class="section-kicker">Poster &amp; Video Designs</span>
+        <h1 class="section-title" style="margin-top:.45rem;">Posters &amp; Videos That Make Your <span class="text-gradient">Shop Look Premium.</span></h1>
         <p class="section-subtitle" style="margin-top:.85rem;">
-          Jewellery, textiles, restaurant, beauty and product poster samples by DMS.
-          Tap any poster to view it full size. Your shop name, offer, phone number and logo can be designed in this style.
+          Promotion video and poster samples by DMS for jewellery, textiles, restaurant, beauty and product brands.
+          Play the video, tap any poster to view it full size. Your shop name, offer, phone number and logo can be designed in this style.
         </p>
+        <div class="promo-video-wrap">
+          <span class="section-kicker">Sample Promotion Videos</span>
+          <div class="promo-video-card" style="margin-top:1rem;">
+            <video controls playsinline preload="metadata" poster="assets/videos/saree-shop-promotion-poster.webp" aria-label="Saree Shop Promotion Video">
+              <source src="assets/videos/saree-shop-promotion.mp4" type="video/mp4" />
+              Your browser does not support video playback.
+            </video>
+            <div class="poster-body" style="text-align:left;">
+              <span class="portfolio-tag">Promotion Video</span>
+              <h2>Saree Shop Promotion Video</h2>
+              <p>Short shop promotion video sample, made for Instagram Reels, Facebook and WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+
+        <span class="section-kicker">Sample Poster Designs</span>
         <div class="poster-filters" role="group" aria-label="Filter posters">
           <button type="button" class="btn btn-primary poster-filter-btn" data-filter="all" aria-pressed="true">All Posters</button>
           <button type="button" class="btn btn-secondary poster-filter-btn" data-filter="jewellery" aria-pressed="false">Jewellery</button>
