@@ -50,5 +50,5 @@
 <p>After payment, send the screenshot on WhatsApp for confirmation &amp; invoice.</p>
 <p><a href="policies.html">Policies &amp; Terms</a></p></div></div></section></main>
 <script>
-try{var d=JSON.parse(localStorage.getItem('dmsPayment')||'null');if(d){if(d.qr){var i=document.getElementById('pay-qr');i.src=d.qr;i.style.display='inline';document.getElementById('pay-soon').style.display='none'}if(d.name)document.getElementById('pay-name').textContent=d.name;if(d.upi)document.getElementById('pay-upi').textContent='UPI ID: '+d.upi}}catch(e){}
+fetch('https://script.google.com/macros/s/AKfycbzZnOivAvXiUmkFb8DDuNUqFPC2vAgUDLuJpIS-LQqLaGDpaVkg4MogBaA1tucOFDydUA/exec?action=getPayment').then(r=>r.json()).then(d=>{if(d){if(d.qr){var i=document.getElementById('pay-qr');i.src=d.qr;i.style.display='inline';document.getElementById('pay-soon').style.display='none'}if(d.name)document.getElementById('pay-name').textContent=d.name;if(d.upi)document.getElementById('pay-upi').textContent='UPI ID: '+d.upi}}).catch(()=>{{}});
 </script></body></html>
