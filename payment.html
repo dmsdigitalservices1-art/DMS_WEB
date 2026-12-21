@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment | DMS Digital Marketing Services &amp; Academy</title>
+  <meta name="description" content="Premium sample poster and promotion video designs by DMS for jewellery, textiles, restaurants, beauty and product brands. DM DMS to get a poster or promotion video for your shop." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>.pay-wrap{max-width:560px;margin:0 auto;padding:3.5rem 0;text-align:center}.pay-card{background:var(--surface);border:2px solid #ffb000;border-radius:var(--radius-lg);padding:2rem}.pay-card img{max-width:320px;width:100%;background:#fff;border-radius:12px;padding:10px}</style>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html#home" class="brand-link" aria-label="DMS Home">
+        <img src="assets/dms-banner.jpg" alt="DMS Logo" class="brand-mark" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">D<span class="text-gradient">M</span>S</span>
+          <span class="brand-sub">Digital Marketing Services &amp; Academy</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="index.html#home" class="nav-link">Home</a>
+        <a href="index.html#services" class="nav-link">Services</a>
+        <a href="index.html#materials" class="nav-link">Materials</a>
+        <a href="index.html#portfolio" class="nav-link">Portfolio</a>
+        <a href="posters.html" class="nav-link" >Posters</a>
+        <a href="news.html" class="nav-link">News</a>
+        <a href="jobs.html" class="nav-link">Jobs</a>
+        <a href="index.html#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main><section><div class="container pay-wrap"><span class="section-kicker">DMS Payment</span>
+<h1 class="section-title">Pay <span class="text-gradient">DMS</span></h1>
+<div class="pay-card"><p>Scan the QR code with GPay / PhonePe / any UPI app</p>
+<img id="pay-qr" src="assets/payment-qr.png" alt="DMS UPI QR Code" onerror="this.style.display='none';document.getElementById('pay-soon').style.display='block'">
+<p id="pay-soon" style="display:none">QR code coming soon. Please contact DMS on WhatsApp.</p>
+<p><strong id="pay-name">DMS Digital Marketing Academy</strong></p>
+<p id="pay-upi"></p>
+<p>After payment, send the screenshot on WhatsApp for confirmation &amp; invoice.</p>
+<p><a href="policies.html">Policies &amp; Terms</a></p></div></div></section></main>
+<script>
+try{var d=JSON.parse(localStorage.getItem('dmsPayment')||'null');if(d){if(d.qr){var i=document.getElementById('pay-qr');i.src=d.qr;i.style.display='inline';document.getElementById('pay-soon').style.display='none'}if(d.name)document.getElementById('pay-name').textContent=d.name;if(d.upi)document.getElementById('pay-upi').textContent='UPI ID: '+d.upi}}catch(e){}
+</script></body></html>
