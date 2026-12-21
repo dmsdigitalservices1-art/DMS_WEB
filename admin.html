@@ -91,6 +91,18 @@
           </button>
         </div>
 
+        <div class="panel-card" style="margin-bottom:1.5rem">
+          <h2 class="panel-card-title">💰 Payment QR Code</h2>
+          <p>Upload QR from your PC. After upload success, it shows on the Payment page.</p>
+          <div class="form-group"><label class="form-label">Payee Name</label><input id="pay-name" class="input" value="DMS Digital Marketing Academy"></div>
+          <div class="form-group"><label class="form-label">UPI ID</label><input id="pay-upi" class="input" placeholder="yourname@okhdfcbank"></div>
+          <div class="form-group"><label class="form-label">QR Code Image</label><input type="file" id="pay-qr-file" accept="image/*" class="input"></div>
+          <img id="pay-qr-preview" style="display:none;max-width:240px;background:#fff;padding:8px;border-radius:10px">
+          <p id="pay-msg"></p>
+          <button type="button" id="pay-save" class="btn btn-primary">Upload QR</button>
+          <button type="button" id="pay-delete" class="btn btn-secondary">Delete QR</button>
+          <a href="payment.html" class="btn btn-secondary">View Payment Page</a>
+        </div>
         <div class="admin-layout">
           <!-- Add / Edit Form -->
           <div class="panel-card">
@@ -300,5 +312,13 @@
   <script src="js/config.js"></script>
   <script src="js/utils.js"></script>
   <script src="js/admin.js"></script>
+<script>
+(function(){var cur={};try{cur=JSON.parse(localStorage.getItem('dmsPayment')||'{}')}catch(e){}
+var n=document.getElementById('pay-name'),u=document.getElementById('pay-upi'),f=document.getElementById('pay-qr-file'),p=document.getElementById('pay-qr-preview'),m=document.getElementById('pay-msg');
+if(cur.name)n.value=cur.name;u.value=cur.upi||'';if(cur.qr){p.src=cur.qr;p.style.display='block'}
+f.onchange=function(){var file=this.files[0];if(!file)return;var r=new FileReader();r.onload=function(){cur.qr=r.result;p.src=r.result;p.style.display='block';m.textContent='QR selected, Upload QR click pannunga'};r.readAsDataURL(file)};
+document.getElementById('pay-save').onclick=function(){cur.name=n.value;cur.upi=u.value;localStorage.setItem('dmsPayment',JSON.stringify(cur));m.textContent='✅ Upload Success! Payment page-la QR theriyum.'};
+document.getElementById('pay-delete').onclick=function(){delete cur.qr;localStorage.setItem('dmsPayment',JSON.stringify(cur));p.style.display='none';m.textContent='QR deleted'};})();
+</script>
 </body>
 </html>
