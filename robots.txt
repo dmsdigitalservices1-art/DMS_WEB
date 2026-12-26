@@ -1,3 +1,14 @@
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /admin.html
+Disallow: /payment-admin
+Disallow: /payment-admin.html
 Sitemap: https://dms-digital-academy.vercel.app/sitemap.xml
+
+
+
+
+
+
+
