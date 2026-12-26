@@ -286,13 +286,7 @@
         return;
       }
 
-      window.open('https://wa.me/919976102935?text=' + encodeURIComponent('Hello DMS, I want to start a project.
-
-Name: ' + name + '
-Email: ' + email + '
-Mobile: ' + mobile + '
-Business: ' + (business || '-') + '
-Message / Service: ' + message), '_blank'); const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
+      window.open('https://wa.me/919976102935?text=' + encodeURIComponent(['Hello DMS, I want to start a project.', '', 'Name: ' + name, 'Email: ' + email, 'Mobile: ' + mobile, 'Business: ' + (business || '-'), 'Message / Service: ' + message].join(String.fromCharCode(10))), '_blank'); const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
       const body = encodeURIComponent(
         'Name: ' + name + '\n' +
         'Email: ' + email + '\n' +
