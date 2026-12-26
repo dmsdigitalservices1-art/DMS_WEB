@@ -636,7 +636,7 @@
   <script src="js/banner-data.js"></script>
   <script src="js/config.js"></script>
   <script src="js/utils.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/app.js?v=20261226"></script>
 <button id="install-app" hidden style="position:fixed;right:16px;bottom:16px;z-index:9999;background:linear-gradient(90deg,#f5c542,#ff7a00);color:#141000;font-weight:800;border:0;border-radius:999px;padding:12px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);cursor:pointer;">📲 Install DMS App</button><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}var deferredPrompt=null;window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredPrompt=e;document.getElementById('install-app').hidden=false;});document.getElementById('install-app').addEventListener('click',function(){if(!deferredPrompt)return;deferredPrompt.prompt();deferredPrompt.userChoice.then(function(){deferredPrompt=null;document.getElementById('install-app').hidden=true;});});window.addEventListener('appinstalled',function(){document.getElementById('install-app').hidden=true;});</script><script>document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();var v=function(id){return document.getElementById(id).value.trim();};var name=v('contact-name'),email=v('contact-email'),mobile=v('contact-mobile'),business=v('contact-business'),message=v('contact-message');if(!name||!email||!mobile||!message){alert('Please fill your name, email, mobile number and message.');return;}var text='Hello DMS, I want to start a project.
 
 Name: '+name+'
