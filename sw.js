@@ -1,4 +1,4 @@
-const CACHE = 'dms-cache-v1';
+const CACHE = 'dms-cache-v2';
 const CORE = ['/', '/index.html', '/posters', '/jobs', '/payment', '/policies', '/manifest.json', '/assets/dms-banner.jpg'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting()));
