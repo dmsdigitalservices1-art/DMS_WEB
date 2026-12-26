@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Service | DMS Digital Services</title>
+<meta name="description" content="Book a shop website, video ad, Google profile, poster and logo, social promotion or local SEO service with DMS Digital Services on WhatsApp.">
+<link rel="icon" href="assets/dms-banner.jpg">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#0a0a0a;color:#f5f0e6;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.94);border-bottom:1px solid #3a2c10;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:900;letter-spacing:1px;color:#f5c542}.logo span{color:#ff7a00}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-weight:600}nav a:hover{color:#f5c542}
+.hero{padding:64px 6% 40px;text-align:center;background:radial-gradient(ellipse at top,#2a1d05 0%,#0a0a0a 65%)}
+.hero img{width:min(760px,100%);border-radius:18px;border:2px solid #f5c542;box-shadow:0 18px 50px rgba(255,122,0,.25);margin-bottom:28px}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.15}.hero h1 span{color:#ff7a00}
+.hero p{max-width:680px;margin:16px auto 0;color:#d8cfba;font-size:18px}
+.section{padding:44px 6%}.section h2{text-align:center;font-size:clamp(26px,4vw,38px);margin-bottom:8px}.section h2 span{color:#f5c542}
+.sub{text-align:center;color:#d8cfba;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:1180px;margin:0 auto}
+.card{background:#151310;border:1px solid #3a2c10;border-radius:16px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:#ff7a00}
+.card img{width:100%;height:180px;object-fit:cover;display:block}
+.card div{padding:18px}.card h3{color:#f5c542;margin-bottom:6px;font-size:20px}.card p{color:#d8cfba;font-size:15px;margin-bottom:14px}
+.pick{display:inline-block;background:linear-gradient(90deg,#f5c542,#ff7a00);color:#141000;font-weight:800;padding:9px 18px;border-radius:999px;border:0;cursor:pointer;font-size:15px}
+.book{max-width:720px;margin:0 auto;background:#151310;border:1px solid #f5c542;border-radius:20px;padding:32px;box-shadow:0 18px 50px rgba(245,197,66,.12)}
+label{display:block;font-weight:700;margin:16px 0 6px;color:#f5c542}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #4a3a18;background:#0f0e0c;color:#fff;font-size:16px;font-family:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid #ff7a00;border-color:#ff7a00}
+.submit{width:100%;margin-top:24px;background:linear-gradient(90deg,#f5c542,#ff7a00);color:#141000;font-size:18px;font-weight:900;padding:15px;border:0;border-radius:999px;cursor:pointer}
+.alt{display:block;text-align:center;margin-top:14px;background:#1faa55;color:#fff;font-weight:800;padding:14px;border-radius:999px;font-size:16px}
+.note{text-align:center;color:#b8ad94;font-size:14px;margin-top:14px}
+footer{text-align:center;padding:30px 6%;border-top:1px solid #3a2c10;color:#b8ad94}
+footer b{color:#f5c542}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="/">DMS <span>DIGITAL</span></a>
+<nav><a href="/">Home</a><a href="/posters">Posters</a><a href="/jobs">Jobs</a><a href="/payment">Payment</a><a href="/book" style="color:#ff7a00">Book a Service</a></nav>
+</header>
+<section class="hero">
+<img src="assets/dms-banner.jpg" alt="DMS Digital Services">
+<h1>Book a <span>Service</span></h1>
+<p>Grow your shop online with DMS. Choose a service below, fill the short form, and your booking opens directly in WhatsApp — no advance needed to enquire.</p>
+</section>
+<section class="section">
+<h2>Our <span>Services</span></h2>
+<p class="sub">Tap “Book this” on any service and it will be selected in the form for you.</p>
+<div class="grid">
+<article class="card"><img src="assets/works/store-website.webp" alt="Shop website by DMS"><div><h3>Shop Website</h3><p>A fast, mobile-friendly website for your shop with products, offers and a WhatsApp order button.</p><button class="pick" data-service="Shop Website">Book this</button></div></article>
+<article class="card"><img src="assets/works/advertisement.webp" alt="Video ad by DMS"><div><h3>Video Ad</h3><p>Eye-catching promotional videos and reels that showcase your products and offers.</p><button class="pick" data-service="Video Ad">Book this</button></div></article>
+<article class="card"><img src="assets/works/hall.webp" alt="Google business profile by DMS"><div><h3>Google Profile</h3><p>Set up and optimise your Google Business Profile so customers find you on Search and Maps.</p><button class="pick" data-service="Google Profile">Book this</button></div></article>
+<article class="card"><img src="assets/works/wedding-invitation.webp" alt="Poster and logo design by DMS"><div><h3>Poster &amp; Logo</h3><p>Professional posters, banners and a logo that gives your business a strong identity.</p><button class="pick" data-service="Poster &amp; Logo">Book this</button></div></article>
+<article class="card"><img src="assets/works/brand-promotion.webp" alt="Social media promotion by DMS"><div><h3>Social Promotion</h3><p>Instagram, Facebook and WhatsApp promotion that brings more customers to your shop.</p><button class="pick" data-service="Social Promotion">Book this</button></div></article>
+<article class="card"><img src="assets/works/bag.webp" alt="Local SEO by DMS"><div><h3>Local SEO</h3><p>Rank higher for searches in your area so nearby customers choose your shop first.</p><button class="pick" data-service="Local SEO">Book this</button></div></article>
+</div>
+</section>
+<section class="section" id="booking">
+<h2>Send Your <span>Booking</span></h2>
+<p class="sub">Fill this form — submitting opens WhatsApp with your booking message ready to send.</p>
+<form class="book" id="bookForm">
+<label for="name">Your Name *</label>
+<input id="name" name="name" required placeholder="e.g. Kumar" autocomplete="name">
+<label for="shop">Shop / Business Name *</label>
+<input id="shop" name="shop" required placeholder="e.g. Kumar Textiles, Salem">
+<label for="phone">Phone / WhatsApp Number *</label>
+<input id="phone" name="phone" required type="tel" inputmode="tel" placeholder="e.g. 98XXXXXXXX" autocomplete="tel">
+<label for="service">Service *</label>
+<select id="service" name="service" required>
+<option value="">— Select a service —</option>
+<option>Shop Website</option>
+<option>Video Ad</option>
+<option>Google Profile</option>
+<option>Poster &amp; Logo</option>
+<option>Social Promotion</option>
+<option>Local SEO</option>
+</select>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" placeholder="Tell us about your shop and what you need…"></textarea>
+<button class="submit" type="submit">📲 Book on WhatsApp — 98433 64726</button>
+<a class="alt" href="https://wa.me/918124605001?text=Hello%20DMS%2C%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener">💬 WhatsApp us on 81246 05001</a>
+<p class="note">We will reply on WhatsApp with the details and next steps.</p>
+</form>
+</section>
+<footer><b>DMS Digital Services</b> · Shop Websites · Video Ads · Google Profile · Posters &amp; Logo · Social Promotion · Local SEO</footer>
+<script>
+document.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){document.getElementById('service').value=b.dataset.service;document.getElementById('booking').scrollIntoView({behavior:'smooth'});});});
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();var v=function(id){return document.getElementById(id).value.trim();};var msg='Hello DMS, I want to book a service.\n\nName: '+v('name')+'\nShop: '+v('shop')+'\nPhone: '+v('phone')+'\nService: '+v('service')+'\nMessage: '+(v('message')||'-');window.open('https://wa.me/919843364726?text='+encodeURIComponent(msg),'_blank');});
+</script>
+</body>
+</html>
