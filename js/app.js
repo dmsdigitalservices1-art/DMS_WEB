@@ -278,15 +278,21 @@
 
       const name = els.contactName.value.trim();
       const email = els.contactEmail.value.trim();
-      const business = els.contactBusiness.value.trim();
+      const mobile = document.getElementById('contact-mobile').value.trim(); const business = els.contactBusiness.value.trim();
       const message = els.contactMessage.value.trim();
 
-      if (!name || !email || !business || !message) {
+      if (!name || !email || !mobile || !message) {
         showContactStatus('Please fill in all fields before sending your inquiry.', true);
         return;
       }
 
-      const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
+      window.open('https://wa.me/919976102935?text=' + encodeURIComponent('Hello DMS, I want to start a project.
+
+Name: ' + name + '
+Email: ' + email + '
+Mobile: ' + mobile + '
+Business: ' + (business || '-') + '
+Message / Service: ' + message), '_blank'); const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
       const body = encodeURIComponent(
         'Name: ' + name + '\n' +
         'Email: ' + email + '\n' +
