@@ -512,7 +512,7 @@
 
         <style>
         .owner-wrap{text-align:center;margin:0 auto 2rem;max-width:360px}.owner-label,.members-label{color:#FFB000;letter-spacing:.2em;font-weight:800;text-transform:uppercase;margin:1.5rem 0 1rem;text-align:center}
-        .flip-card{perspective:1000px;min-height:280px}.flip-inner{position:relative;width:100%;height:100%;min-height:280px;transition:transform .8s;transform-style:preserve-3d}.flip-card:hover .flip-inner,.flip-card:focus-within .flip-inner{transform:rotateY(180deg)}
+        .flip-card{perspective:1000px;min-height:280px}.flip-inner{position:relative;width:100%;height:100%;min-height:280px;transition:transform .8s;transform-style:preserve-3d}.flip-card.flipped .flip-inner{transform:rotateY(180deg)}
         .flip-face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.5rem}.flip-back{transform:rotateY(180deg)}
         .flip-face img{width:100%;height:210px;object-fit:cover;object-position:center top;border-radius:18px;border:3px solid #FF6A00}
         </style>
@@ -524,20 +524,21 @@
         <div class="members-label">Members</div>
         <div class="team-grid reveal">
           <article class="team-card flip-card" tabindex="0"><div class="flip-inner">
-            <div class="flip-face"><img src="images/team-d.jpg" alt="D member" onerror="this.outerHTML='<div class=team-avatar>D</div>'"><h3>DEAL</h3><p>Business &amp; Client Management</p></div>
-            <div class="flip-face flip-back"><div class="team-avatar">D</div><h3>D</h3><p>DEAL</p></div>
+            <div class="flip-face"><div class="team-avatar">D</div><h3>DEAL</h3><p>Business &amp; Client Management</p></div>
+            <div class="flip-face flip-back"><img src="images/team-d.jpg" alt="D member" onerror="this.outerHTML='<div class=team-avatar>D</div>'"><h3>DEAL</h3><p>Business &amp; Client Management</p></div>
           </div></article>
           <article class="team-card flip-card" tabindex="0"><div class="flip-inner">
-            <div class="flip-face"><img src="images/team-m.jpg" alt="M member" onerror="this.outerHTML='<div class=team-avatar>M</div>'"><h3>MOCKUP</h3><p>Creative Production</p></div>
-            <div class="flip-face flip-back"><div class="team-avatar">M</div><h3>M</h3><p>MOCKUP</p></div>
+            <div class="flip-face"><div class="team-avatar">M</div><h3>MOCKUP</h3><p>Creative Production</p></div>
+            <div class="flip-face flip-back"><img src="images/team-m.jpg" alt="M member" onerror="this.outerHTML='<div class=team-avatar>M</div>'"><h3>MOCKUP</h3><p>Creative Production</p></div>
           </div></article>
           <article class="team-card flip-card" tabindex="0"><div class="flip-inner">
-            <div class="flip-face"><img src="images/team-s.jpg" alt="S member" onerror="this.outerHTML='<div class=team-avatar>S</div>'"><h3>SALES</h3><p>Marketing &amp; Technology</p></div>
-            <div class="flip-face flip-back"><div class="team-avatar">S</div><h3>S</h3><p>SALES</p></div>
+            <div class="flip-face"><div class="team-avatar">S</div><h3>SALES</h3><p>Marketing &amp; Technology</p></div>
+            <div class="flip-face flip-back"><img src="images/team-s.jpg" alt="S member" onerror="this.outerHTML='<div class=team-avatar>S</div>'"><h3>SALES</h3><p>Marketing &amp; Technology</p></div>
           </div></article>
         </div>
       </div>
     </section>
+    <script>document.querySelectorAll('.flip-card').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('flipped')));</script>
 
     <!-- Contact -->
     <section id="contact" class="section">
