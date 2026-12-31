@@ -266,7 +266,7 @@
   };
   function bloggerViewUrl(item) {
     const m = String(item.driveLink || '').match(/\/file\/d\/([^/]+)/);
-    const mapped = m && BLOGGER_MATERIAL_LINKS[m[1]];
+    const mapped = item.bloggerUrl || (m && BLOGGER_MATERIAL_LINKS[m[1]]);
     if (mapped) return mapped;
     return 'https://dmsdigitalacademy.blogspot.com/search?q=' + encodeURIComponent(item.title || '12th Study Materials');
   }
@@ -556,6 +556,17 @@
     }
 
     try {
+      const staticRes = await fetch('materials.json?v=20261231');
+      if (staticRes.ok) {
+        const staticList = await staticRes.json();
+        if (Array.isArray(staticList) && staticList.length) {
+          state.allMaterials = staticList;
+          hideNotice();
+          populateFilterOptions(state.allMaterials);
+          renderMaterials();
+          return;
+        }
+      }
       const data = await apiGet({ action: 'list' });
       const list = Array.isArray(data.materials) ? data.materials : [];
       state.allMaterials = withFeaturedMaterials(list.filter(function (item) {
