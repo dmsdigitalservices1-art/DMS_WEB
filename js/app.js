@@ -37,11 +37,236 @@
     '1mFoG20HP2_9obFTl1C4PXxnHj5akzRh6': 'https://dmsdigitalacademy.blogspot.com/2026/12/biology-study-material-tamil-medium.html',
     '1mCLIa-FQ5-UGv8ajylobZIIH9H3QGAWV': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-tamil-medium_19.html',
     '1CpDUp7sDHsF71evIBEgp4iRbDy13FIkG': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-english-medium_19.html',
-    '1srOFm2nzE_lEoz5SKVowSpW3OiUkR-OS': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-study-material-free-pdf-dms.html',
+    '1srOFm2nzE_lEoz5SKVowSpW3OiUkR-OS': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-study-material-free-pdf-dms.html',,
+    '1NjG7Imlc4EESP30lCsr6H7J3Xrc6Jczn': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper.html',
+    '1MT6SxCtfuBlEdjj8ye6jdnAvND9nI4XO': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper_01312519209.html',
+    '1AGxFgCj7gV8YlwDr9n_RB6eDktV12cZQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper_075644057.html',
+    '1Bml3-uDVN2yahD3fpqtjQz10pVP8eBHg': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-english-model-question-paper-1.html',
+    '1gVzfHdSScGVOf1HPn7oJUxnIf15a1cSv': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-english-model-question-paper-2.html',
+    '1i7LWPoGEiV27eNHCJ4cx0a7SGfmoaA0-': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-english-model-question-paper-3.html',
+    '1uV9XfjdJHp0nwvsYpOw-e2y2pOKjf2gF': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-1.html',
+    '17GbkzFoTh9lWm_4T3L9MgL4wn-PduInL': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-2.html',
+    '1e2TSertutvIg7B3vrTPdIDxFm5yqP3sI': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-3.html',
+    '1u5g_0THXiTagb2datNnlL2xPZgsXtGMz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-1_062309406.html',
+    '10EOh5NdMyTVHpNg1wB3nt5-DB3KUoUrO': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-2_01814718538.html',
+    '1LhOQW-nlpfVJGy5e7x7LAmTlT_I0l7u9': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-mathematics-model-question-paper-3_0721350577.html',
+    '11GJFd86k-HaA1GlMXwlB2w8wdGBq4cPj': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-1.html',
+    '1_dthfwsWVDX2F000p_jZd6sVLwN6UxYK': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-2.html',
+    '1J7h09RfvVTcfrQIAKiXMFx_Hq_QoHKgJ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-3.html',
+    '1T0PWywBAi6IzHhdNMLA9jpgKZJXcpakj': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-1_0940632246.html',
+    '1chY4TQiFdPUePSU8B1zNfriFfVpWE_tX': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-2_01111046739.html',
+    '1dxxwWN2CnRT2jqUbq87FZYbiViQLZZO7': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-physics-model-question-paper-3_0581114335.html',
+    '18MaJZC-mYlSHBaN0R8OQyctpMNJ2sCTH': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-1.html',
+    '13OaxIesJ2sNf26_ok1b0x3SvgykKYmHX': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-2.html',
+    '1HO1SzeYiU8Ua9T6AO6lfr_PS_M7qNc80': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-3.html',
+    '1BKkFpeF_fTt4d0JAY3nqk0lgPf9Bj_kU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-1_02142651372.html',
+    '1AUd4jH4IM4bAXUy3KJlktJWmfKNv2wWd': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-2_0659569453.html',
+    '1L6EurzS7QPSn3YAmJDyc3fLDaxCoQkGP': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-chemistry-model-question-paper-3_0613022942.html',
+    '1MCHJ3SphTf2RxNweKGwY42mrlBngbCbI': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-1.html',
+    '192obhefLS0q1LsV-35j_Ef2G1MPZcVug': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-2.html',
+    '1R8IuWcp-WoUI7fSnfAstL8Jj7KnipZ5h': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-3.html',
+    '14jqXZlFYcpNITI9W5Zui7F-R0EnRi4aw': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-1_0858372209.html',
+    '14PLa1hxzv7zYjawj2fANZ1lIrOP0gh3L': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-2_0764585206.html',
+    '17y3VlW4_UNjtweRIv4qngp0qI7-GjSgU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-biology-model-question-paper-3_01346552393.html',
+    '1Z2LoG4y9FNqv0NJkssv1yJoGjOLnkKtl': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-1.html',
+    '12mki2sQ0gMl1X2jBe17FDYxwQF3MSvx7': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-2.html',
+    '1O13EgbzL9C21cuXhMJ4f1YwVF8oSH0qL': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-3.html',
+    '1Y8AznbQXNNVhtuGnfg9wQRw9KhptR-bq': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-1_01779119888.html',
+    '1KpQLdWKLKrcAeESq2FJQvHV7JjLb7ckp': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-2_0799111502.html',
+    '1XL23BA3WyYVhZrb37tuPOzw7iU2bu6_f': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-botany-model-question-paper-3_0819917473.html',
+    '1YGrKXLM7Qdd1ElnGNn1w1c__I9_dJw17': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-1.html',
+    '1RMMzAMYo7yy8hFW9Cwu52Bx6xSYONLoU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-2.html',
+    '1tRgFXsBNrnfB_JONho5CLGThm50JwKP6': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-3.html',
+    '1KXJeFhMxv8TrpLszEWYFRLXsEeZYq2_S': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-1_01311340958.html',
+    '1mLW7Ms4e76szfGhfoYp4yEJ8vcWMo5PJ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-2_01412681908.html',
+    '1KGzm5h7q7UlG_K_hZu7p_uGFFmgxHEaz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-zoology-model-question-paper-3_01193129324.html',
+    '1fF254UD87xmdt4HsxXSfUGYD5wActVQu': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-1.html',
+    '1eqDk8nTD1-RPSHM5EQXJcjlMzpTwlf3i': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-2.html',
+    '1YZ8WL7iKOpbXuUukSfgPkGtPyYNBotMj': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-3.html',
+    '1X6VMQcCMjpDgNIQujTlUWWPHJY-khvpl': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-1_02066623830.html',
+    '1QAkxJYswNDFFVrZpcr0E48HW14Y6EB-C': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-2_01256907883.html',
+    '1HK6JDWOQHiSeJwDcdyl7E60RPxHqakKE': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-history-model-question-paper-3_01271251068.html',
+    '1tmk4rpgNryEu_3d_GI9bxcKBTI5In3Qq': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-1.html',
+    '16728lEGFp3JSm6SZZa-Rk_Hbjchfi5UN': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-2.html',
+    '1Ag9fQPlV4HHPrTwl56SRMZJyl-VKSliK': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-3.html',
+    '1S6ICdmRYZ2L5-Ijpp3fu3u-n_TZxDg_7': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-1_0164035882.html',
+    '1B9KrJWJPXlJD22bj-BMx-D58pFZ9Seyz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-2_0767044016.html',
+    '1d-O4qhbgdsjq8R14Ec3sOWAEOs6AeeiT': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-commerce-model-question-paper-3_0918667682.html',
+    '1PUTZ3x5VriJsOjtlV-J8qtyAtvshxZJg': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-1.html',
+    '1kksxRwqCa6VIV0PZ01S9RK8sT3ak135k': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-2.html',
+    '1d-ZBBoOljSd_hmL68KEg8YM5xiGDrgVx': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-3.html',
+    '1E-z4U6LefT0ww3sjX-lA2FqvzaGhSIKE': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-1_044679595.html',
+    '1vADZqOIgREik5kHBT-VHCReQ004Q7o3d': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-2_0388972284.html',
+    '1QY4qHi2EYa1QAtlca98W7TAvjf3M0rO4': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-model-question-paper-3_0395743872.html',
+    '1PmRwg7-iL45qXZe0QrEJsw6c91-cvies': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper.html',
+    '1B-GXXvlAVZjwpdtR9EDTiztCwowu5eyz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper_0163558837.html',
+    '1zkf_27TKURpGZQM2bOe7-z_36ObVHuwS': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper_016013712.html',
+    '1KDOR8KKnAWmuygzHfblqbcg5P67yWqiH': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper_01796516447.html',
+    '1ja6oxiMBbr3HfrO1FvvpSFWUnkm47LtG': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper_01697671013.html',
+    '1Zv_Tl98lchgXBip_5BlGyWINNmH0kVg2': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-microbiology-model-question-paper_0554141282.html',
+    '1jZ5p_aBMjpGKk9wEUsIwxSNjayuOI5Z-': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper.html',
+    '1LiFXlPkGUSJvU_aDZfy61Ns6eRZQuzLZ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper_01692836053.html',
+    '1gA262T5c2g451dQplx8pkU7kvYJ-d9z5': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper_01937579924.html',
+    '1_AXLOqNB0zV0FnW6M6gN4G_6z9Icr9X4': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper_0580226573.html',
+    '1tB-J0T1GaWS0JFWp5p3ynkPy89nzhQtX': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper_01501771874.html',
+    '1N-l3zLoZJ5AWgTbrmwFdTcj9AShcBg9b': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-bio-chemistry-model-question-paper_0193922770.html',
+    '17b9rpYfXOJqO53fYCqOAjyoUHbJcVqPR': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question.html',
+    '1jbQH0BI3grxb8sWfVpbqtj0L-wbdYdB2': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question_01036822828.html',
+    '1jPW3eOvRTHOT794yHbXVMBlJkLE83lW2': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question_01599736341.html',
+    '1yGZRhW4MrsBrX47LxPboC6gRYWDdOPe3': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question_01336985542.html',
+    '1oK3C7RtEpgu6BlChYZrlpFdHJXIHkOT4': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question_01721962235.html',
+    '13F7cZPyJ-W8Pj7GqBEvW_7dOILoBptVu': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-general-model-question_0105594085.html',
+    '1sbB7L3XiMgbvhewxqdITJFOLeqq4_p1Z': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question.html',
+    '11O7gVWxdKYYxEOPDY58iSofGYL2PvjY8': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question_01379569081.html',
+    '1ge2PjNd2JyRnV39qULQ06JvtPufX0r1h': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question_01440288584.html',
+    '1SjUuLZiKNH42P_4uxcW-sUZ-GHY28u3a': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question_0551147612.html',
+    '1Zrb-d0HOMDyPtDyKOUP881UQ2nYgPreJ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question_0260773710.html',
+    '1WCXZ77oeSqnu_dXQDMCwdOAnIljQZ1Jf': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nutrition-dietetics-model-question_0721398585.html',
+    '1Np64L4qXG5v7jY46py3qxR-3zlrgA4Fh': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper.html',
+    '1sWgDVOCG3n7LAVfx39KejsriHY9k01bU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper_0537658063.html',
+    '1B8C2eDuiY231xbCUUYbhMT-GMqRhvt9e': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper_088581162.html',
+    '1A4VwAmv3uaEL6qZzWiQteDkGhZTL8Fma': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper_02059167687.html',
+    '1v5xc06OusYLg0vVEBB-yhrzCi5WMnCoy': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper_0952033434.html',
+    '1qRiN0YnWHO5ntqkDsnGPrvIz693YOtN4': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-home-science-model-question-paper_0336079233.html',
+    '16Rk7mrHfrqVBym0-3GQwJcvF1jsJdY4n': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model.html',
+    '12EAXu0Xzn2ZF5v-5IDsHczgCHgz7Yg-V': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model_01818848173.html',
+    '1AmsNSMiJE2N_RJLpNcru3TxOYcgb9eAr': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model_01613504431.html',
+    '1jE4hS-8oIXoYhPw-kCRIJ6wgK9pgMclm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model_01072181607.html',
+    '1RiK9VLRalHJSr_lB25OnTx_HGLSq2xab': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model_0572405218.html',
+    '1t2ZfrwU69Qn0lB9-ZZj_8q-XyUdZneYk': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-business-mathematics-model_02022562765.html',
+    '1JclSHSQ2beNzBopXiPCLZCrF5kH-zM39': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-1.html',
+    '1slVfaDg2OCGMCs7aCzYpDCIrnyTfYe7C': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-2.html',
+    '1T2LIhW8n1S7-ZpNPNJhEUNUoLYqH60Ss': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-3.html',
+    '1R_blT8sZlxGMj0fckoJs08JgfstNMifs': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-1_0159699732.html',
+    '1sCtFf5W2SViqUblBruOPyqWIA02ehJo9': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-2_01606683374.html',
+    '1vr39_9j1MwSOUTpjlWQIrLraCIF9vQvm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-geography-model-question-paper-3_01298956771.html',
+    '1j5ZEiSCrIVqwHUtcz0dWnNkHaawPbTKI': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-1.html',
+    '1aZY_F0bluNk2GZRy7mrDOLBWGbNLI-Uv': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-2.html',
+    '1DYfEzIGPVWgg5ECJSxK7Gc8yD_JofJT0': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-3.html',
+    '1HdbMqo0WlIq7X-A8s-FG2Gc4BROjEJqi': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-1_01807785168.html',
+    '1btTV0UyNki7EvaIuOPvAuHCdZETtD7H8': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-2_0365887940.html',
+    '1GTUughUEh5l3fvlyhoKrKRPE4X_-iKgQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-statistics-model-question-paper-3_0771124936.html',
+    '1XJvE6jkSzRQ4BjR8HHjCMB023XJY1Lkx': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question.html',
+    '1p4FW0v-5_yb16UUbaJR_PtcXnb3PxcnQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question_01499907886.html',
+    '1_lsa7mXzh_o7UfxNC4bLzNFQTqZcwf9K': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question_0915252580.html',
+    '1UjHqWUY4zjooz0qZyuNe7vIfIw8jKjRj': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question_0461643991.html',
+    '1bMY2DfASS0-ULJRgV_SGstTFVM9Ufqqs': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question_01316931028.html',
+    '1UCV4Pt0Dsgolvy4owUdmhDc52oM9nNPh': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-political-science-model-question_0862171165.html',
+    '1m0jprmkStPEkRkC_2oLVzlBtgXyHU5eE': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-ethics-model-question-paper-1.html',
+    '1UV49yqpljPRTvuzCm5oFLWrsweM2QnKA': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-ethics-model-question-paper-2.html',
+    '12wElWDgie3T8__eR3p4UZAyQiUwPivPz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-ethics-model-question-paper-3.html',
+    '1w6dyc_IXylAyaXwlZonOjO5x6aKZ9KZG': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question.html',
+    '14vpAQ5MeMRaYaTK0DqIWSUzlgE2jWH5f': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question_0909473601.html',
+    '1mRe_EHBICORknp4iridFlHDwvdCQC3Wm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question_036075049.html',
+    '17uWozXU8iFB75BHyGFx3iqkYuojRQDDc': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question_0744675777.html',
+    '10xZNX-tAf6TAWIJz5nR9tuB4XUtFJnHd': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question_01688842200.html',
+    '1N1V52w2ktpOvD2jcFPpGstderpczeliV': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-computer-science-model-question_079976470.html',
+    '1bGVJHfEi6oYTJo2rpTly-TlOngRYPLFr': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-communicative-english-model.html',
+    '16Zx9yBSTwRPzDjYn96a2zD8MDJdhVhoy': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-communicative-english-model_01931611094.html',
+    '1DGo0966_D6EtPR_ZTemFzjoz3p_7hu5S': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-communicative-english-model_0633553451.html',
+    '1rTggoPfPODWrkYoK6qENa5zrwqDeBwC-': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-advanced-tamil-model-question.html',
+    '1brezFJeu-xRh--Y4xfHuARdOI_bYtE1a': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-advanced-tamil-model-question_01217139614.html',
+    '1ntf9hc945mYOtNZljDy6Ajqgc5gwmnDw': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-advanced-tamil-model-question_01345015569.html',
+    '1Lw3HwO3nuvSkNfDfIGSowiTHfWi7iRhn': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-1.html',
+    '1oykJ36AbjLFMImO2d-LVvZFfdVQwS58p': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-2.html',
+    '11YnvQ0N7XUXwj_hrHl9IPQOmInr6td5F': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-3.html',
+    '1k_1bLK51KiGNZm4U3NhI3ebtBvSuTmdR': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-1_01627027868.html',
+    '1J69WW3kXqN3lAmSBbldr25UDjAyQRpiR': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-2_01200999157.html',
+    '1uhNclSwmst59g0QttjZlIW6Q4ccjcNGF': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-economics-model-question-paper-3_0721111426.html',
+    '1Y8XQKhPedxcHT1cSiH6LO81pQcUAUjyf': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-arabic-model-question-paper-1-free.html',
+    '1s5d_YBFYyXZeI6SgnME0WuAVNKcqm-_V': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-arabic-model-question-paper-2-free.html',
+    '1E9VoGRjwXU5_I2qETUqSuyw3tOc_wdge': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-arabic-model-question-paper-3-free.html',
+    '19ZQB-at32PdTETdPhC5f2-sobUw2mmkN': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-french-model-question-paper-1-free.html',
+    '1zDy6vJqte1pF_qrGU7ZRUliab2SbdCWY': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-french-model-question-paper-2-free.html',
+    '1YmimiR3-qGzwrD2Q5H-ES59HDGD7hLJB': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-french-model-question-paper-3-free.html',
+    '1-7YRJNKBpTmA1X68xYYG1X0QxqjQpwnY': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-german-model-question-paper-1-free.html',
+    '1ym-eA9vpWMXES3fVrWREA4IezcAKPrhG': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-german-model-question-paper-2-free.html',
+    '1rSs3jYgVb75oqjFarvnF8Zi070zavYoQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-german-model-question-paper-3-free.html',
+    '1a8BxUMDqCRrN_qGTJUqn7geVBt8LXRET': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-hindi-model-question-paper-1-free.html',
+    '1VGXFsW1vURpe-7A7iRzwBii3mv891-eg': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-hindi-model-question-paper-2-free.html',
+    '1zcJbsHMZ3nTVrmK8SCS3BS4LjQtvALoa': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-hindi-model-question-paper-3-free.html',
+    '1du5cWgIVT4J4vcA5rwcb45JRvYvrbhvQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-malayalam-model-question-paper-1.html',
+    '1yc9QqMG4V_11xIUPyU5zWHyzGf2Jv8e1': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-malayalam-model-question-paper-2.html',
+    '1aPSxpL2uqlLYM-bgYFPWEA8WXh5_kICa': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-malayalam-model-question-paper-3.html',
+    '166vQ3NxKBP_pPVAB3ertjKe_0g9X-dpc': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-sanskrit-model-question-paper-1.html',
+    '1TryPy1Zlfrs9n48L_qpV7UTdFSP7-_Nc': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-sanskrit-model-question-paper-2.html',
+    '11iUas8WaLgybEAraj66HZ-y6eYu3M5Xa': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-sanskrit-model-question-paper-3.html',
+    '1DRKYBfyvT7Zocz8iHOZmJLygC0AC-Pxx': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-urdu-model-question-paper-1-free.html',
+    '1Yx15OBzDasmHilbT6ezVCcH3UXIMZuri': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-urdu-model-question-paper-2-free.html',
+    '1HYvfBp6mxppKR8MoLjlrp0oVZt9UnuKc': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-urdu-model-question-paper-3-free.html',
+    '1fb_czMBoJ__ZmdD1IhjdY9ESw9hR_tZn': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-kannada-model-question-paper-1.html',
+    '1dXGvu79gcZ-Se-W3V78SmzpiVNRhK3ae': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-kannada-model-question-paper-2.html',
+    '1zPFRK8DrLakXZUIYZLmul0m19nX2WGoo': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-kannada-model-question-paper-3.html',
+    '1EVBjF6OXXVWvcscFeZko6pWBtJWdql1l': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-telugu-model-question-paper-1-free.html',
+    '1m_OLGvEKofCGY7HbPXCISZud2ulY_W4R': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-telugu-model-question-paper-2-free.html',
+    '1-eZeMq2QZhWMGIqz9GOp1Y-fp6ZpSxHm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-telugu-model-question-paper-3-free.html',
+    '1AQ5DrtkPbmGK1En3dWqgjByh6LYCGaVO': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question.html',
+    '1Gr_6bhLcUXfV8zvIAK00Kf9RNMVHyfAs': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question_01640404174.html',
+    '1pGP4XZM6hE529dls-_N9qRUuJ8mV5oBN': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question_01544822199.html',
+    '1i2D95XJzYEnmMokNMR5fxDS4lfBzyNjm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question_0585714820.html',
+    '1YyV-bzGGHUNP2q-Ixp3JUumGyUziwUkX': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question_0660030717.html',
+    '1PM4T-sXQpfaXDEZaAmeDnYL7NClyJFd3': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-machinist-model-question_02099980431.html',
+    '1WdFshu_w6eHUCVAtehDCmqdEz2c9zbow': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances.html',
+    '1BgmSk54oOErv51q6FBwhC78oV0nbrjMS': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances_01959414207.html',
+    '1dhlE3adnYVEGbCafs2g7xGDPE5g8lIGX': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances_0400143319.html',
+    '1myxsBEaCyhOj441ID5u95SeyVyWR6fje': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances_01084918071.html',
+    '1JcIpolaXsryDfQnMlj_q12TzUA5JBqm9': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances_01252867404.html',
+    '1zJnv0xRtNbPxFuswzbL1guTxeBUB8RA2': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electrical-machines-appliances_0482856949.html',
+    '1mMGzxhd1UVLYxSpfIZY63aZ40G8b_ATm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model.html',
+    '1slBHob9XMZmeZkGl5TC347rUGqWL4Rnt': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model_01441793072.html',
+    '1-satNeFFe_sPHlsekBYIJC7fJffJeBOB': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model_01866713986.html',
+    '1-vuoZVxEIgp06lsFMQ8rMw1niZuJOQCO': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model_01853520362.html',
+    '1vQiFhKjCxgC4LhN7EVqrPdxZIHEKX3pF': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model_0277582125.html',
+    '1PF8SY74VrsLpFBkADpSKHsfYckSpucX_': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-electronic-equipments-model_01878053405.html',
+    '1vc6GeprCiFHoYScg9TPQU9TqyplsQGqG': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question.html',
+    '10MxVLzlzjqtt0bucJfsMAMvaDXVtUNvx': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question_01318581165.html',
+    '1vuJ_8nqFCB272XbZKdW9tutOGnYdqXcD': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question_01674947391.html',
+    '1TJTcZnbHAaKBKlUwEFqRfZF5mAdcD6BN': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question_0725060456.html',
+    '1HjztOMk2p55SdbtpfYb7KDUAgFhUhr_o': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question_0310826423.html',
+    '11IGA_DfnS7JB1CjJfVxVNOMYwEJKuDl8': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-draughtsman-civil-model-question_01546578672.html',
+    '1hlNi47OyPkBxf6Ms9LQvFpfGhFrkgBcW': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper.html',
+    '1uyehd03DfCLw64UOQaCjbuI81iRJVjO1': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper_0969328777.html',
+    '1sPz78rXk7gwwkMB0LV0q7Y8CqAI9GqNI': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper_0121757327.html',
+    '1ga2fzbn0mMLCT6y8FuJ0zJou3vTJhUIn': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper_01636566556.html',
+    '1kTuv4yFIsKmh788U8kLqeXdEwFgP9FAD': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper_01495671351.html',
+    '15EVubWzgYi3lZa81XDZdU5I_99VxpF3P': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-auto-mechanic-model-question-paper_0227658342.html',
+    '1MTGNaNUf-ABJtHzIarY6ug8a9eZPViGP': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question.html',
+    '1NDat2VtPBJg-vLwhefKC0gzRBLswTXK-': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question_0867721248.html',
+    '1H6f6M0ENkgxCCPw5qauEHGcCa3MOohEe': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question_01817360804.html',
+    '16s-hKhggAfYkLLErhgZpvPpVvbfilbar': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question_0638092255.html',
+    '16hczlh0Dnfh42WJelqDtJH78TtS89RNM': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question_01185722106.html',
+    '1-fIHDAGt5aQsgh0cKJmhHX4ITvL5tQId': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-nursing-vocational-model-question_01421849372.html',
+    '1Gu-DITT_r_BEKxB-td8FjmLcms4Dq5KU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model.html',
+    '1o1WSUdCgJrH11De-DBS9LpVgLegRhl3d': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model_01231972088.html',
+    '1eejl48Ycs-4pA1vQBQJkgXc-7UgAh_g1': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model_0639855421.html',
+    '1aTdXjzFREcFSWPV-3xDw3z-6jdpt86Mt': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model_01428851834.html',
+    '1_XMXCByEVVNhlI_XWi-c096Z4TDbgjBz': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model_0101611023.html',
+    '1qyvQsXiSuXGn2RAmKWZPMmFO2WHTWZ49': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-dress-designing-model_01066263465.html',
+    '1mYgv6223ouX48zqgyMmnn4esfA0ABY0u': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-food-management-child-care-model.html',
+    '1batSgMZ0ahhJwg9QDXQvYa3fpYRuNQnW': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-food-management-child-care-model_01151466590.html',
+    '1L4rMYXqfLvseWs0AmpIYnRrTrBlzaOS7': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-food-management-child-care-model_01056769287.html',
+    '1kb4S9Jlqem3EScST-hmNX2J2i0o_Y78m': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question.html',
+    '1Tjct40E3-otRF4JTMgR28TgFgaKMA4CI': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question_01129627440.html',
+    '1X65I40V1cLQjNG4HlH4szSiZr1d3Turh': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question_01575807762.html',
+    '1JiL7i-mc7ut2x0qruPGBHe8iL-IGLdy0': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question_0193150416.html',
+    '1zkx3EpU8b9VH_Weg7acoNbwau_lNNbCD': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question_0300555601.html',
+    '1g9lxSY9RFuZIx7RJ8dKwrt8DlMwDAoNc': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-office-management-model-question_0222275675.html',
+    '1qVzb_dEqC4aFRdiV0O6a1rUoYwoQ6ASo': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model.html',
+    '1bWG-SI5lyBxf4-7sCToAfadsJ5Fa6JDm': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model_0113506516.html',
+    '1OwwuN8m7r28cxlw5tPjshPSJmZpp27fx': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model_01716373994.html',
+    '1haPiYsp-tH7SGW_1Vsw_nXAjBPEcb-YQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model_0919626152.html',
+    '1IoMjc-5Blqx6lVfA0j4luLm1F3YCtv2Y': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model_0659148398.html',
+    '1OjuidrsE82nHTAQ2CgOL4UcsJv8fKdPp': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-accountancy-auditing-model_01319894112.html',
+    '1y0GYV9IoZc3xdNplX2KgyclmbiLLdKrh': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-agricultural-science-model.html',
+    '1qX0m896bWbz2DpQiaxpMYT84J5uwdiwP': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-agricultural-science-model_01525617689.html',
+    '1FERsvFcj97FUmfCnNzUCrx_8AsH501as': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-agricultural-science-model_02138760242.html',
+    '1MUDgwHPFKHFYShnUgu31lBdibGSpRx2B': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-technology-model-question.html',
+    '1v5SepVzMG9u1gJK-m6Uh8HaYrgi-EI3M': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-technology-model-question_01699566346.html',
+    '1aFXYObScqqIHfhk4koFh2q9m-CdWR2OU': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-textile-technology-model-question_02009759543.html'
   };
-/* Mapping for the 225 Model Question Papers: each Blogger post embeds its Drive file ID, so build Drive ID to Blogger post URL from the Blogger feed; View opens the post, not search. */ const BLOGGER_FEED_LINKS = {}; function loadBloggerFeedLinks() { window.__dmsBloggerFeed = function (data) { ((data && data.feed && data.feed.entry) || []).forEach(function (entry) { var alt = (entry.link || []).filter(function (l) { return l.rel === 'alternate'; })[0]; if (!alt || !alt.href) return; var html = (entry.content && entry.content.$t) || ''; var re = /drive\.google\.com\/(?:file\/d\/|uc\?[^"'<> ]*?id=)([A-Za-z0-9_-]{10,})/g; var m; while ((m = re.exec(html)) !== null) { if (!BLOGGER_FEED_LINKS[m[1]]) BLOGGER_FEED_LINKS[m[1]] = alt.href; } }); if (state.allMaterials.length) renderMaterials(); }; [1, 151, 301].forEach(function (start) { var s = document.createElement('script'); s.src = 'https://dmsdigitalacademy.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=150&callback=__dmsBloggerFeed&start-index=' + start; document.head.appendChild(s); }); } function bloggerViewUrl(item) {
+  function bloggerViewUrl(item) {
     const m = String(item.driveLink || '').match(/\/file\/d\/([^/]+)/);
-    const mapped = m && (BLOGGER_MATERIAL_LINKS[m[1]] || BLOGGER_FEED_LINKS[m[1]]);
+    const mapped = m && BLOGGER_MATERIAL_LINKS[m[1]];
     if (mapped) return mapped;
     return 'https://dmsdigitalacademy.blogspot.com/search?q=' + encodeURIComponent(item.title || '12th Study Materials');
   }
@@ -120,7 +345,7 @@
     bindRevealAnimations();
     bindFilters();
     bindContactForm();
-    loadBloggerFeedLinks(); loadMaterials();
+    loadMaterials();
   }
 
   function bindNavigation() {
@@ -278,15 +503,15 @@
 
       const name = els.contactName.value.trim();
       const email = els.contactEmail.value.trim();
-      const mobile = document.getElementById('contact-mobile').value.trim(); const business = els.contactBusiness.value.trim();
+      const business = els.contactBusiness.value.trim();
       const message = els.contactMessage.value.trim();
 
-      if (!name || !email || !mobile || !message) {
+      if (!name || !email || !business || !message) {
         showContactStatus('Please fill in all fields before sending your inquiry.', true);
         return;
       }
 
-      window.location.href = 'https://wa.me/919976102935?text=' + encodeURIComponent(['Hello DMS, I want to start a project.', '', 'Name: ' + name, 'Email: ' + email, 'Mobile: ' + mobile, 'Business: ' + (business || '-'), 'Message / Service: ' + message].join(String.fromCharCode(10))); const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
+      const subject = encodeURIComponent('New Project Inquiry from ' + name + ' (' + business + ')');
       const body = encodeURIComponent(
         'Name: ' + name + '\n' +
         'Email: ' + email + '\n' +
@@ -340,11 +565,47 @@
       populateFilterOptions(state.allMaterials);
       renderMaterials();
     } catch (err) {
-      showNotice(err.message || 'Unable to load study materials right now. Please try again shortly.', true);
-      state.allMaterials = FEATURED_MATERIALS.slice();
+      try {
+        state.allMaterials = await loadMaterialsFromBlogger();
+        hideNotice();
+      } catch (e) {
+        showNotice('Unable to load study materials right now. Please try again shortly.', true);
+        state.allMaterials = FEATURED_MATERIALS.slice();
+      }
       populateFilterOptions(state.allMaterials);
       renderMaterials();
     }
+  }
+
+  function loadMaterialsFromBlogger() {
+    return new Promise(function (resolve, reject) {
+      var entries = [], done = 0;
+      window.__dmsMaterialsFeed = function (data) {
+        entries = entries.concat((data && data.feed && data.feed.entry) || []);
+        if (++done < 3) return;
+        var seen = {}, list = [];
+        entries.forEach(function (entry) {
+          var html = (entry.content && entry.content.$t) || '';
+          var m = html.match(/drive\.google\.com\/(?:file\/d\/|uc\?[^"'<>]*?id=)([A-Za-z0-9_-]{10,})/);
+          var alt = (entry.link || []).filter(function (l) { return l.rel === 'alternate'; })[0];
+          if (!m || !alt || seen[m[1]]) return;
+          seen[m[1]] = 1;
+          BLOGGER_FEED_LINKS[m[1]] = alt.href;
+          var cats = (entry.category || []).map(function (c) { return c.term; });
+          var type = cats.indexOf('Model Question Paper') >= 0 ? 'Model Question Paper' : (cats.indexOf('Important Questions') >= 0 ? 'Important Questions PDF' : 'Study Material');
+          var subject = cats.filter(function (c) { return ['12th','Model Question Paper','Study Materials','Important Questions'].indexOf(c) < 0; })[0] || 'General';
+          list.push({ title: entry.title.$t.replace(/ — Free PDF$/, ''), class: '12th', subject: subject, type: type, description: 'Free PDF — tap View to open the material page and download.', driveLink: 'https://drive.google.com/file/d/' + m[1] + '/view', createdAt: entry.published && entry.published.$t });
+        });
+        list.length ? resolve(list) : reject(new Error('empty'));
+      };
+      [1, 151, 301].forEach(function (start) {
+        var s = document.createElement('script');
+        s.src = 'https://dmsdigitalacademy.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=150&callback=__dmsMaterialsFeed&start-index=' + start;
+        s.onerror = function () { if (++done >= 3 && !entries.length) reject(new Error('feed')); };
+        document.head.appendChild(s);
+      });
+      setTimeout(function () { if (!entries.length) reject(new Error('timeout')); }, 20000);
+    });
   }
 
   function populateFilterOptions(materials) {
