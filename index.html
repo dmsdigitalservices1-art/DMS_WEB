@@ -46,6 +46,7 @@
         <a href="#about" class="nav-link">About</a>
         <a href="#services" class="nav-link">Services</a>
         <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#materials" class="nav-link">Materials</a>
         <a href="posters.html" class="nav-link">Posters</a>
         <a href="#team" class="nav-link">Team</a>
         <a href="payment.html" class="nav-link">Payment</a>
@@ -72,9 +73,16 @@
           </p>
 
           <div class="hero-cta-row">
+            <a href="#materials" class="btn btn-primary">Study Materials</a>
             <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
             <a href="#contact" class="btn btn-secondary">Start a Project</a>
           </div>
+          <form class="hero-search-form" id="hero-search-form">
+            <div class="search-input-wrap">
+              <input type="search" id="hero-search-input" class="form-input" placeholder="Search 12th study materials, model papers..." aria-label="Search study materials" />
+            </div>
+            <button type="submit" class="btn btn-primary">Search Materials</button>
+          </form>
         </div>
 
         <div class="hero-visual">
@@ -423,6 +431,27 @@
         <div style="text-align:center;margin-top:2rem;">
           <a href="posters.html" class="btn btn-primary">View Poster &amp; Video Designs →</a>
         </div>
+      </div>
+    </section>
+
+    <!-- Materials -->
+    <section id="materials" class="section">
+      <div class="container">
+        <div class="section-header section-header-center reveal">
+          <span class="section-kicker">DMS Academy</span>
+          <h2 class="section-title">12th Study <span class="text-gradient">Materials.</span></h2>
+          <p class="section-desc">Free study materials and TN model question papers. Tap View to open the material page and download the PDF.</p>
+        </div>
+        <div id="public-notice"></div>
+        <div class="filters-bar">
+          <div class="filter-field"><label class="filter-label" for="materials-search">Search</label><input type="search" id="materials-search" class="form-input" placeholder="Search subject, material..." /></div>
+          <div class="filter-field"><label class="filter-label" for="filter-class">Class</label><select id="filter-class" class="form-input"><option value="">All Classes</option></select></div>
+          <div class="filter-field"><label class="filter-label" for="filter-subject">Subject</label><select id="filter-subject" class="form-input"><option value="">All Subjects</option></select></div>
+          <div class="filter-field"><label class="filter-label" for="filter-type">Type</label><select id="filter-type" class="form-input"><option value="">All Types</option></select></div>
+          <div class="filter-field"><label class="filter-label">&nbsp;</label><button type="button" id="reset-filters-btn" class="btn btn-secondary">Reset</button></div>
+        </div>
+        <div class="materials-meta-row"><span class="results-count" id="results-count">Loading materials...</span></div>
+        <div class="materials-grid" id="materials-grid"></div>
       </div>
     </section>
 
