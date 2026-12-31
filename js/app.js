@@ -37,7 +37,7 @@
     '1mFoG20HP2_9obFTl1C4PXxnHj5akzRh6': 'https://dmsdigitalacademy.blogspot.com/2026/12/biology-study-material-tamil-medium.html',
     '1mCLIa-FQ5-UGv8ajylobZIIH9H3QGAWV': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-tamil-medium_19.html',
     '1CpDUp7sDHsF71evIBEgp4iRbDy13FIkG': 'https://dmsdigitalacademy.blogspot.com/2026/12/physics-study-material-english-medium_19.html',
-    '1srOFm2nzE_lEoz5SKVowSpW3OiUkR-OS': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-study-material-free-pdf-dms.html',,
+    '1srOFm2nzE_lEoz5SKVowSpW3OiUkR-OS': 'https://dmsdigitalacademy.blogspot.com/2026/12/maths-study-material-free-pdf-dms.html',
     '1NjG7Imlc4EESP30lCsr6H7J3Xrc6Jczn': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper.html',
     '1MT6SxCtfuBlEdjj8ye6jdnAvND9nI4XO': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper_01312519209.html',
     '1AGxFgCj7gV8YlwDr9n_RB6eDktV12cZQ': 'https://dmsdigitalacademy.blogspot.com/2026/12/12th-general-tamil-model-question-paper_075644057.html',
